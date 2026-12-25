@@ -1,0 +1,5 @@
+.env
+.omni-executor/
+__pycache__/
+*.pyc
+launch_posts.md
